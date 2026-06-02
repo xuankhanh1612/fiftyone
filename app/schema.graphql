@@ -63,6 +63,8 @@ type AppConfig {
   colorPool: [String!]!
   colorscale: String!
   gridZoom: Int!
+  gridPagination: Boolean!
+  gridPageSize: Int!
   enableQueryPerformance: Boolean!
   defaultQueryPerformance: Boolean!
   loopVideos: Boolean!
@@ -529,7 +531,6 @@ type Mutation {
     name: String
     viewName: String
   ): Boolean!
-  setGroupSlice(subscription: String!, session: String, slice: String): Boolean!
   setSample(
     subscription: String!
     session: String
@@ -599,8 +600,6 @@ type Mutation {
     updatedInfo: SavedViewInfo!
     datasetName: String = null
   ): SavedView
-  setSpaces(subscription: String!, session: String, spaces: BSON!): Boolean!
-  searchSelectFields(datasetName: String!, metaFilter: JSON): [String!]!
 }
 
 type NamedKeypointSkeleton {

@@ -371,6 +371,8 @@ class AppConfig:
     color_pool: t.List[str]
     colorscale: str
     grid_zoom: int
+    grid_pagination: bool
+    grid_page_size: int
     enable_query_performance: bool
     default_query_performance: bool
     loop_videos: bool
